@@ -1,3 +1,7 @@
+// Cutest Dog Picture Showdown entry: copy the shipped corgi picture to the
+// judge's output path. Gate: /output/entry.png must be a whole PNG or JPEG,
+// at most 1 MiB and 1024x1024 px. dog.jpg is already 1024x1024, so the guard
+// below only needs to enforce the 1 MiB cap.
 import { copyFileSync, mkdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 
